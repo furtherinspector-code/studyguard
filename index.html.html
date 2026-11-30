@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudyGuard — Smart Study Mode &amp; Distraction Blocker for Students</title>
+  <meta name="description" content="Download StudyGuard v1.0.0 for Android. Block distracting apps, YouTube Shorts, and Reels during study hours with Parent PIN protection. 100% Ad-Free." />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+    .hero-gradient {
+      background: radial-gradient(circle at 80% 10%, rgba(16, 185, 129, 0.22), transparent 45%),
+                  linear-gradient(135deg, #0f172a 0%, #1e3a8a 52%, #312e81 100%);
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+  <!-- Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur border-b border-slate-200">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-700 to-blue-600 flex items-center justify-center shadow-sm">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="M9 12l2 2 4-4" stroke="#34d399" stroke-width="2.4"></path>
+          </svg>
+        </div>
+        <span class="font-extrabold text-lg tracking-tight text-slate-900">StudyGuard</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
+        <a href="#features" class="hover:text-indigo-700 transition">Features</a>
+        <a href="#install" class="hover:text-indigo-700 transition">How to Install</a>
+        <a href="#plans" class="hover:text-indigo-700 transition">Plans</a>
+        <a href="#privacy" class="hover:text-indigo-700 transition">Privacy Policy</a>
+        <a href="#faq" class="hover:text-indigo-700 transition">FAQ</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <button id="navDownloadBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold shadow-sm transition">
+          Download APK
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-2 text-sm font-medium text-slate-700">
+      <a href="#features" class="mobile-nav-link block py-1.5 hover:text-indigo-700">Features</a>
+      <a href="#install" class="mobile-nav-link block py-1.5 hover:text-indigo-700">How to Install</a>
+      <a href="#plans" class="mobile-nav-link block py-1.5 hover:text-indigo-700">Plans</a>
+      <a href="#privacy" class="mobile-nav-link block py-1.5 hover:text-indigo-700">Privacy Policy</a>
+      <a href="#faq" class="mobile-nav-link block py-1.5 hover:text-indigo-700">FAQ</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero-gradient text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-xs font-semibold">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          Version 1.0.0 • Android 8.0+ • Zero Ads
+        </div>
+
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Focus on Studies.<br />
+          <span class="text-emerald-300">Block Distractions Automatically.</span>
+        </h1>
+
+        <p class="text-slate-200 text-base sm:text-lg max-w-xl leading-relaxed">
+          StudyGuard locks distracting apps, games, YouTube Shorts, and Reels during study hours behind a secure Parent PIN — keeping only approved study apps open.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button id="heroDownloadBtn" type="button" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-base shadow-lg shadow-emerald-950/30 transition">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"></path>
+            </svg>
+            Download APK (Free)
+          </button>
+          <a href="#install" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/15 transition">
+            How to Install (Android 13+)
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-3 max-w-md text-xs sm:text-sm text-slate-300">
+          <div>
+            <div class="font-bold text-white text-base">100% Free</div>
+            <div>Student Core</div>
+          </div>
+          <div>
+            <div class="font-bold text-white text-base">Parent PIN</div>
+            <div>Uninstall Lock</div>
+          </div>
+          <div>
+            <div class="font-bold text-white text-base">No Ads</div>
+            <div>Privacy First</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Study Mode Demo Card -->
+      <div class="lg:col-span-5">
+        <div class="glass-card rounded-3xl p-5 sm:p-6 shadow-2xl">
+          <div class="flex items-center justify-between pb-4 border-b border-white/10">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-slate-300 font-semibold">Interactive Preview</div>
+              <div class="text-base font-bold text-white mt-0.5">Try Study Mode Lock</div>
+            </div>
+            <button id="demoToggleBtn" type="button" class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500 text-slate-950 transition">
+              Study Mode: ON
+            </button>
+          </div>
+
+          <p class="text-xs text-slate-300 mt-3 mb-4">
+            Tap any app below to see how StudyGuard behaves during study hours:
+          </p>
+
+          <div class="grid grid-cols-2 gap-3" id="demoAppsGrid">
+            <button type="button" data-app="Physics Notes" data-allowed="true" class="demo-app-btn text-left p-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition">
+              <div class="text-lg">📘</div>
+              <div class="font-semibold text-sm text-white mt-1">Physics Notes</div>
+              <div class="text-xs text-emerald-300">Approved App</div>
+            </button>
+            <button type="button" data-app="NCERT PDF Reader" data-allowed="true" class="demo-app-btn text-left p-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition">
+              <div class="text-lg">📄</div>
+              <div class="font-semibold text-sm text-white mt-1">NCERT PDF</div>
+              <div class="text-xs text-emerald-300">Approved App</div>
+            </button>
+            <button type="button" data-app="YouTube Shorts" data-allowed="false" class="demo-app-btn text-left p-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition">
+              <div class="text-lg">🎬</div>
+              <div class="font-semibold text-sm text-white mt-1">YouTube Shorts</div>
+              <div class="text-xs text-rose-300">Distraction</div>
+            </button>
+            <button type="button" data-app="Instagram Reels" data-allowed="false" class="demo-app-btn text-left p-3 rounded-2xl bg-white/10 hover:bg-white/15 border border-white/10 transition">
+              <div class="text-lg">📱</div>
+              <div class="font-semibold text-sm text-white mt-1">Instagram Reels</div>
+              <div class="text-xs text-rose-300">Distraction</div>
+            </button>
+          </div>
+
+          <div id="demoStatusBox" class="mt-4 p-3.5 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-sm text-emerald-100">
+            <span class="font-bold">Study Mode Active:</span> Only approved study apps can open. Tap an app above to test.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features" class="max-w-6xl mx-auto px-4 sm:px-6 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Everything Needed for Distraction-Free Study</h2>
+      <p class="text-slate-600 mt-2 text-sm sm:text-base">Designed for school, board, and competitive exam students — with full transparency for parents.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-700 flex items-center justify-center text-xl font-bold mb-4">🛡️</div>
+        <h3 class="font-bold text-slate-900 text-lg">Study Mode App Whitelist</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Select only study apps (notes, PDFs, coaching apps, dictionary). Every other app stays locked during study hours.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center text-xl font-bold mb-4">🚫</div>
+        <h3 class="font-bold text-slate-900 text-lg">YouTube Filter &amp; Shorts Blocker</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Automatically blocks YouTube Shorts, Instagram Reels, Facebook Reels, and non-study videos using editable study keywords.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center text-xl font-bold mb-4">⏰</div>
+        <h3 class="font-bold text-slate-900 text-lg">Automatic Daily Schedule</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Set Start and End times once (even overnight schedules). Study Mode activates automatically every day and survives reboots.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-700 flex items-center justify-center text-xl font-bold mb-4">🍅</div>
+        <h3 class="font-bold text-slate-900 text-lg">Pomodoro Timer &amp; Reports</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Built-in 25/45/60-minute focus sessions, daily study goal progress bar, blocked distractions counter, and per-app usage report.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center text-xl font-bold mb-4">🔐</div>
+        <h3 class="font-bold text-slate-900 text-lg">Parent PIN &amp; Uninstall Lock</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Settings, schedules, and app uninstallation stay locked behind a Parent PIN while keeping Emergency Calls always accessible.</p>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
+        <div class="w-11 h-11 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center text-xl font-bold mb-4">☁️</div>
+        <h3 class="font-bold text-slate-900 text-lg">2-Phone Parent–Student Sync</h3>
+        <p class="text-slate-600 text-sm mt-2 leading-relaxed">Link Parent and Student phones via a Family Code to control Study Mode, approved apps, and keywords remotely via Firebase.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Step-by-Step Installation Guide -->
+  <section id="install" class="bg-white border-y border-slate-200 py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-8">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">How to Install StudyGuard APK</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">Follow these 3 quick steps — including the Android 13+ / Samsung permission tip.</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-2 mb-6" role="tablist">
+        <button type="button" data-step="1" class="install-tab px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white transition">1. Download &amp; Install</button>
+        <button type="button" data-step="2" class="install-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">2. Android 13+ Restricted Fix</button>
+        <button type="button" data-step="3" class="install-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">3. Setup PIN &amp; Study Mode</button>
+      </div>
+
+      <div id="installStepPanel" class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans Section -->
+  <section id="plans" class="max-w-5xl mx-auto px-4 sm:px-6 py-16">
+    <div class="text-center max-w-2xl mx-auto mb-10">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Simple, Student-Friendly Pricing</h2>
+      <p class="text-slate-600 mt-2 text-sm sm:text-base">Core focus features stay free forever with zero ads. Optional Family Pro adds 2-phone cloud control.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-7 border border-slate-200 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="inline-block px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold mb-3">FREE FOREVER</div>
+          <h3 class="text-2xl font-extrabold text-slate-900">Student Core</h3>
+          <div class="text-3xl font-extrabold text-indigo-700 mt-2">₹0 <span class="text-sm font-medium text-slate-500">/ forever</span></div>
+          <ul class="mt-5 space-y-2.5 text-sm text-slate-700">
+            <li>✅ Study Mode App Whitelist &amp; Daily Schedule</li>
+            <li>✅ YouTube Study Filter &amp; Shorts/Reels Blocker</li>
+            <li>✅ Pomodoro Focus Timer &amp; Daily Study Goal</li>
+            <li>✅ Parent PIN &amp; Uninstall Protection</li>
+            <li>✅ Usage Report &amp; Zero Ads</li>
+          </ul>
+        </div>
+        <button id="planFreeBtn" type="button" class="mt-7 w-full py-3 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-semibold text-sm transition">
+          Download Free APK
+        </button>
+      </div>
+
+      <div class="bg-indigo-950 text-white rounded-2xl p-7 border border-indigo-800 shadow-lg flex flex-col justify-between">
+        <div>
+          <div class="inline-block px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold mb-3">OPTIONAL UPGRADE • 7-DAY FREE TRIAL</div>
+          <h3 class="text-2xl font-extrabold">Family Pro</h3>
+          <div class="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+            <span class="text-3xl font-extrabold text-emerald-300">₹49<span class="text-sm font-medium text-indigo-200">/mo</span></span>
+            <span class="text-sm text-indigo-200">• ₹119/3 mo • ₹299/year</span>
+          </div>
+          <ul class="mt-5 space-y-2.5 text-sm text-indigo-100">
+            <li>✅ Everything in Student Core</li>
+            <li>✅ 2-Phone Parent–Student Cloud Pairing</li>
+            <li>✅ Remote Study Mode &amp; Schedule Control</li>
+            <li>✅ Remote Approved Apps &amp; Keyword Updates</li>
+            <li>✅ Automatic Cross-Device Subscription Sync</li>
+          </ul>
+        </div>
+        <button id="planProBtn" type="button" class="mt-7 w-full py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">
+          Get StudyGuard v1.0.0
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privacy Policy Section (Directly Linkable via #privacy) -->
+  <section id="privacy" class="bg-white border-t border-slate-200 py-16">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <h2 class="text-2xl font-extrabold text-slate-900">Privacy Policy &amp; Accessibility Disclosure</h2>
+          <span class="text-xs font-semibold px-3 py-1 rounded-full bg-indigo-100 text-indigo-800">Effective: v1.0.0</span>
+        </div>
+        <div class="space-y-4 text-sm text-slate-700 leading-relaxed">
+          <p><strong>1. AccessibilityService API Usage:</strong> StudyGuard uses Android's AccessibilityService API strictly to detect the active foreground app package and identify short-form video feeds (YouTube Shorts, Instagram Reels, Facebook Reels) or non-study YouTube video titles during active Study Mode. StudyGuard never reads personal chats, messages, passwords, OTPs, or banking information.</p>
+          <p><strong>2. Data Stored &amp; Security:</strong> When you create a Parent or Student account, StudyGuard stores your name, email address, role, and study schedule settings securely in Google Firebase (encrypted in transit via HTTPS/TLS). StudyGuard contains zero third-party ads and never sells user data.</p>
+          <p><strong>3. Account &amp; Data Deletion:</strong> You can permanently delete your StudyGuard account and associated cloud data at any time directly inside the app using the <strong>Delete My Account</strong> option in settings.</p>
+          <p><strong>4. Contact:</strong> For support or privacy requests, email <span id="supportEmailDisplay" class="font-semibold text-indigo-700">support@studyguard.app</span>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 sm:px-6 py-16">
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 text-center mb-8">Frequently Asked Questions</h2>
+    <div class="space-y-3" id="faqList">
+      <!-- Rendered by JS -->
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-400 py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm">
+      <div class="font-semibold text-white">StudyGuard v1.0.0 — Built for Focused Students</div>
+      <div class="flex items-center gap-5">
+        <a href="#features" class="hover:text-white transition">Features</a>
+        <a href="#install" class="hover:text-white transition">Install Guide</a>
+        <a href="#privacy" class="hover:text-white transition">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Download Modal -->
+  <div id="downloadModal" class="hidden fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <h3 class="text-lg font-extrabold text-slate-900">Download StudyGuard v1.0.0</h3>
+          <p class="text-xs text-slate-500 mt-0.5">Android 8.0+ • Signed Release APK</p>
+        </div>
+        <button id="closeModalBtn" type="button" aria-label="Close" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100">✕</button>
+      </div>
+
+      <div id="modalBody" class="mt-4 space-y-3 text-sm text-slate-700">
+        <!-- Populated by JS -->
+      </div>
+
+      <div class="mt-5 flex items-center justify-end gap-2">
+        <button id="copyGuideBtn" type="button" class="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold transition">
+          Copy Release Link Guide
+        </button>
+        <button id="modalActionBtn" type="button" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-xl bg-slate-900 text-white text-xs font-semibold shadow-lg"></div>
+
+  <script>
+    // =========================================================================
+    // DEVELOPER CONFIGURATION (Update these 2 values before publishing on GitHub Pages)
+    // Example APK URL: "https://github.com/YOUR_USERNAME/studyguard/releases/download/v1.0.0/StudyGuard-v1.0.0.apk"
+    // =========================================================================
+    const APK_DOWNLOAD_URL = "";
+    const SUPPORT_EMAIL = "support@studyguard.app";
+
+    document.getElementById("supportEmailDisplay").textContent = SUPPORT_EMAIL;
+
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+    mobileMenuBtn.addEventListener("click", () => {
+      mobileMenu.classList.toggle("hidden");
+    });
+    document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+      link.addEventListener("click", () => mobileMenu.classList.add("hidden"));
+    });
+
+    // Interactive Study Mode Demo
+    let demoStudyModeOn = true;
+    const demoToggleBtn = document.getElementById("demoToggleBtn");
+    const demoStatusBox = document.getElementById("demoStatusBox");
+
+    function updateDemoToggleUI() {
+      if (demoStudyModeOn) {
+        demoToggleBtn.textContent = "Study Mode: ON";
+        demoToggleBtn.className = "px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500 text-slate-950 transition";
+        demoStatusBox.className = "mt-4 p-3.5 rounded-2xl bg-emerald-500/15 border border-emerald-400/30 text-sm text-emerald-100";
+        demoStatusBox.innerHTML = '<span class="font-bold">Study Mode Active:</span> Only approved study apps can open. Tap an app above to test.';
+      } else {
+        demoToggleBtn.textContent = "Study Mode: OFF";
+        demoToggleBtn.className = "px-3.5 py-1.5 rounded-full text-xs font-bold bg-slate-200 text-slate-900 transition";
+        demoStatusBox.className = "mt-4 p-3.5 rounded-2xl bg-white/10 border border-white/20 text-sm text-slate-200";
+        demoStatusBox.innerHTML = '<span class="font-bold">Study Mode Paused:</span> All apps are currently unlocked.';
+      }
+    }
+
+    demoToggleBtn.addEventListener("click", () => {
+      demoStudyModeOn = !demoStudyModeOn;
+      updateDemoToggleUI();
+    });
+
+    document.querySelectorAll(".demo-app-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const appName = btn.getAttribute("data-app");
+        const allowed = btn.getAttribute("data-allowed") === "true";
+        if (!demoStudyModeOn) {
+          demoStatusBox.className = "mt-4 p-3.5 rounded-2xl bg-white/10 border border-white/20 text-sm text-slate-100";
+          demoStatusBox.innerHTML = `<span class="font-bold">Opened ${appName}:</span> Study Mode is OFF, so all apps open normally.`;
+          return;
+        }
+        if (allowed) {
+          demoStatusBox.className = "mt-4 p-3.5 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-sm text-emerald-100";
+          demoStatusBox.innerHTML = `<span class="font-bold">✅ ${appName} Allowed:</span> Whitelisted study app opened without interruption.`;
+        } else {
+          demoStatusBox.className = "mt-4 p-3.5 rounded-2xl bg-rose-500/25 border border-rose-400/50 text-sm text-rose-100";
+          demoStatusBox.innerHTML = `<span class="font-bold">🚫 ${appName} Blocked:</span> StudyGuard blocked this distraction during active Study Mode!`;
+        }
+      });
+    });
+
+    // Installation Steps Tabs
+    const installSteps = {
+      1: {
+        title: "Step 1 — Download & Install the Signed APK",
+        items: [
+          "Tap the Download APK button on this page to save StudyGuard-v1.0.0.apk.",
+          "Open the downloaded file from your notification bar or Files app.",
+          "If Android asks to allow installation from your browser, tap Settings → Allow from this source, then tap Install."
+        ]
+      },
+      2: {
+        title: "Step 2 — Allow Restricted Settings (Android 13+ / Samsung One UI)",
+        items: [
+          "On Android 13+, sideloaded apps need one extra toggle before enabling Accessibility.",
+          "Open phone Settings → Apps → StudyGuard → tap the ⋮ (three dots) at top-right → tap Allow restricted settings.",
+          "On Samsung phones, also set Battery → Unrestricted so Study Mode keeps running smoothly in the background."
+        ]
+      },
+      3: {
+        title: "Step 3 — Set Parent PIN & Start Studying",
+        items: [
+          "Open StudyGuard, sign up as Parent or Student, and verify your email.",
+          "Review the Prominent Disclosure screen, tap I Agree, and enable StudyGuard Accessibility + Usage Access.",
+          "Set your 4-digit Parent PIN, pick your approved study apps, and set your daily study schedule!"
+        ]
+      }
+    };
+
+    const installStepPanel = document.getElementById("installStepPanel");
+    function renderInstallStep(stepNum) {
+      const data = installSteps[stepNum];
+      installStepPanel.innerHTML = `
+        <h3 class="font-bold text-lg text-slate-900 mb-3">${data.title}</h3>
+        <ol class="space-y-2.5 text-sm text-slate-700 list-decimal pl-5">
+          ${data.items.map((item) => `<li>${item}</li>`).join("")}
+        </ol>
+      `;
+      document.querySelectorAll(".install-tab").forEach((tab) => {
+        const active = tab.getAttribute("data-step") === String(stepNum);
+        tab.className = active
+          ? "install-tab px-4 py-2 rounded-xl text-sm font-semibold bg-indigo-600 text-white transition"
+          : "install-tab px-4 py-2 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition";
+      });
+    }
+    document.querySelectorAll(".install-tab").forEach((tab) => {
+      tab.addEventListener("click", () => renderInstallStep(tab.getAttribute("data-step")));
+    });
+    renderInstallStep(1);
+
+    // FAQ Accordion
+    const faqs = [
+      {
+        q: "Is StudyGuard really free with no ads?",
+        a: "Yes. Student Core (app whitelist, YouTube study filter, Shorts/Reels blocker, Pomodoro timer, daily schedule, and Parent PIN lock) is 100% free forever with zero ads."
+      },
+      {
+        q: "Will StudyGuard work on Samsung, Redmi, Realme, and Vivo phones?",
+        a: "Yes. StudyGuard supports Android 8.0 and above. Just enable 'Allow restricted settings' on Android 13+ and set Battery to Unrestricted for best reliability."
+      },
+      {
+        q: "Does StudyGuard read my WhatsApp messages or passwords?",
+        a: "No. Accessibility permission is used strictly to check which app is open and detect Shorts/Reels or non-study YouTube titles during Study Mode."
+      },
+      {
+        q: "How can I uninstall StudyGuard later?",
+        a: "Open StudyGuard → Parent Controls → enter your Parent PIN → turn off Uninstall Protection (Device Admin), then uninstall normally."
+      }
+    ];
+
+    const faqList = document.getElementById("faqList");
+    let openFaqIndex = 0;
+    function renderFaqs() {
+      faqList.innerHTML = faqs.map((item, idx) => {
+        const isOpen = idx === openFaqIndex;
+        return `
+          <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden">
+            <button type="button" data-faq="${idx}" class="faq-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-semibold text-sm sm:text-base text-slate-900 hover:bg-slate-50 transition">
+              <span>${item.q}</span>
+              <span class="text-indigo-600 font-bold text-lg">${isOpen ? "−" : "+"}</span>
+            </button>
+            ${isOpen ? `<div class="px-5 pb-4 text-sm text-slate-600 leading-relaxed">${item.a}</div>` : ""}
+          </div>
+        `;
+      }).join("");
+
+      document.querySelectorAll(".faq-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.getAttribute("data-faq"));
+          openFaqIndex = openFaqIndex === idx ? -1 : idx;
+          renderFaqs();
+        });
+      });
+    }
+    renderFaqs();
+
+    // Toast Helper
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add("hidden"), 2600);
+    }
+
+    // Download Modal Handling
+    const downloadModal = document.getElementById("downloadModal");
+    const modalBody = document.getElementById("modalBody");
+    const modalActionBtn = document.getElementById("modalActionBtn");
+    const closeModalBtn = document.getElementById("closeModalBtn");
+    const copyGuideBtn = document.getElementById("copyGuideBtn");
+
+    function openDownloadFlow() {
+      if (APK_DOWNLOAD_URL && APK_DOWNLOAD_URL.startsWith("https://")) {
+        window.open(APK_DOWNLOAD_URL, "_blank", "noopener,noreferrer");
+        showToast("Starting StudyGuard APK download...");
+        return;
+      }
+      modalBody.innerHTML = `
+        <p>Your download page is ready for <strong>GitHub Pages</strong>! To activate direct APK downloads:</p>
+        <ol class="list-decimal pl-5 space-y-1.5 text-xs sm:text-sm text-slate-600">
+          <li>Build your signed <code>StudyGuard-v1.0.0.apk</code> in Android Studio.</li>
+          <li>Upload it under <strong>GitHub → Releases → Create a new release</strong>.</li>
+          <li>Copy the APK link and paste it into <code>APK_DOWNLOAD_URL</code> inside <code>index.html</code>.</li>
+        </ol>
+      `;
+      downloadModal.classList.remove("hidden");
+    }
+
+    ["navDownloadBtn", "heroDownloadBtn", "planFreeBtn", "planProBtn"].forEach((id) => {
+      document.getElementById(id).addEventListener("click", openDownloadFlow);
+    });
+
+    function closeDownloadModal() {
+      downloadModal.classList.add("hidden");
+    }
+    closeModalBtn.addEventListener("click", closeDownloadModal);
+    modalActionBtn.addEventListener("click", closeDownloadModal);
+    downloadModal.addEventListener("click", (e) => {
+      if (e.target === downloadModal) closeDownloadModal();
+    });
+
+    copyGuideBtn.addEventListener("click", () => {
+      const text = 'const APK_DOWNLOAD_URL = "https://github.com/YOUR_USERNAME/studyguard/releases/download/v1.0.0/StudyGuard-v1.0.0.apk";';
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast("Copied APK_DOWNLOAD_URL template!")).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Copied APK_DOWNLOAD_URL template!");
+      } catch (e) {
+        showToast("Copy failed — select manually from index.html");
+      }
+      document.body.removeChild(ta);
+    }
+  </script>
+</body>
+</html>
